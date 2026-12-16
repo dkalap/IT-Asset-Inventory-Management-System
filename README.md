@@ -1,24 +1,31 @@
-IT Asset & Inventory Management System
+** 💻 IT Asset & Inventory Management System**
 
-Project Overview
+A PostgreSQL-based database project to manage IT assets, employee allocations, vendor information, and maintenance records using SQL.
 
-The IT Asset & Inventory Management System is a database management project developed using PostgreSQL. It helps an organization maintain and manage its IT assets, employee information, vendors, asset allocations, and maintenance records.
+<p align="center">   <img src="https://img.shields.io/badge/Database-PostgreSQL%2018-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>   <img src="https://img.shields.io/badge/Tool-pgAdmin%204-2F6792?style=for-the-badge" alt="pgAdmin 4"/>   <img src="https://img.shields.io/badge/Language-SQL-orange?style=for-the-badge" alt="SQL"/> </p>
 
-The project focuses on organizing IT inventory data and retrieving useful information through SQL queries.
+**📌 Project Overview**
 
-Objectives
+The IT Asset & Inventory Management System is a database management project developed using PostgreSQL.
+
+It is designed to organize company IT inventory information, including employees, vendors, assets, asset allocations, and maintenance records.
+
+The project demonstrates practical SQL skills through database design, data management, filtering, sorting, grouping, joins, and subqueries.
+
+**🎯 Project Objectives** :
 
 Maintain employee and vendor information.
 
-Track company IT assets and their current status.
+Track company IT assets and their availability.
 
-Record asset allocation to employees.
+Record assets allocated to employees.
 
-Maintain asset repair and maintenance records.
+Maintain asset repair and maintenance details.
 
-Retrieve inventory information using SQL queries.
+Retrieve useful inventory information using SQL queries.
 
-Technologies Used
+
+**🛠️ Technologies Used**
 
 Database: PostgreSQL 18
 
@@ -36,16 +43,16 @@ Each asset can have allocation records.
 
 One asset can have multiple maintenance records.
 
-How to Run the Project
+⚙️ **How to Run the Project**
 
-Install PostgreSQL and pgAdmin 4.
+1. Install PostgreSQL and pgAdmin 4.
 
-Create a database named it_asset_management.
+2. Create a database named it_asset_management.
 
-Open the Query Tool connected to that database.
+3. Open the Query Tool connected to that database.
 
-Execute database/create_tables.sql to create all five tables.
+4. Execute database/create_tables.sql to create all five tables.
 
-Execute database/insert_data.sql to insert the sample records.
+5. Execute database/insert_data.sql to insert the sample records.
 
-Execute the queries from queries/support_queries.sql to retrieve and analyze the data.
+6. Execute the queries from queries/support_queries.sql to retrieve and analyze the data.
