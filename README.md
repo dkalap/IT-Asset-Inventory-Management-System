@@ -1,4 +1,4 @@
-** 💻 IT Asset & Inventory Management System**
+ 💻 **IT Asset & Inventory Management System**
 
 A PostgreSQL-based database project to manage IT assets, employee allocations, vendor information, and maintenance records using SQL.
 
@@ -33,15 +33,15 @@ Database Management Tool: pgAdmin 4
 
 Language: SQL
 
-Database Relationships
+**Database Relationships:**
 
-One vendor can supply multiple assets.
+i) One vendor can supply multiple assets.
 
-One employee can receive multiple assets over time.
+ii) One employee can receive multiple assets over time.
 
-Each asset can have allocation records.
+iii) Each asset can have allocation records.
 
-One asset can have multiple maintenance records.
+iv) One asset can have multiple maintenance records.
 
 ⚙️ **How to Run the Project**
 
